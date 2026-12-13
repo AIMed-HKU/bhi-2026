@@ -36,7 +36,29 @@
       action.textContent = 'Open in Colab';
       action.setAttribute('aria-label', 'Open ' + demo.label + ' in Colab (new tab)');
     } else { action.disabled = true; action.textContent = 'Notebook coming soon'; }
-    article.append(action); document.querySelector('#demo-grid').append(article);
+    article.append(action);
+    const qr = document.createElement('figure');
+    qr.className = 'demo-qr';
+    if (active && demo.qrImage) {
+      const qrLink = document.createElement('a');
+      qrLink.href = url; qrLink.target = '_blank'; qrLink.rel = 'noopener noreferrer';
+      qrLink.setAttribute('aria-label', 'Open ' + demo.label + ' in Colab using its QR code (new tab)');
+      const image = document.createElement('img');
+      image.src = demo.qrImage;
+      image.alt = demo.label + ' QR code: ' + demo.title;
+      image.width = 180; image.height = 180;
+      qrLink.append(image);
+      const caption = document.createElement('figcaption');
+      caption.textContent = 'Scan to open in Colab';
+      qr.append(qrLink, caption);
+    } else {
+      qr.classList.add('is-pending');
+      const caption = document.createElement('figcaption');
+      caption.textContent = 'QR code coming soon';
+      qr.append(caption);
+    }
+    article.append(qr);
+    document.querySelector('#demo-grid').append(article);
   }
   const siteUrl = safeUrl(config.siteUrl);
   if (!siteUrl) throw new Error('Set a valid HTTPS siteUrl in config.js.');

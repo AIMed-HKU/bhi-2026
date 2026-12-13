@@ -8,6 +8,7 @@ window.BHI_CONFIG = {
       tags: ['AE', 'VAE', 'GAN', 'BloodMNIST'],
       note: 'Pretrained models included · CPU is sufficient',
       url: 'https://colab.research.google.com/drive/1CJrzDe8um4A3juA_muh4h-j5O_AYlqgZ',
+      qrImage: 'Demo-1-QR.png',
       available: true
     },
     {
@@ -21,6 +22,7 @@ window.BHI_CONFIG = {
       tags: ['Qwen', 'Multimodal AI'],
       note: 'Follow the runtime instructions in the notebook',
       url: 'https://colab.research.google.com/drive/1vli_8MQVt_g5nDZvsCzi8192OHsojluc?usp=sharing',
+      qrImage: 'Demo-3-QR.png',
       available: true
     }
   ]

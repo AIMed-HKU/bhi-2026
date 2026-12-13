@@ -12,11 +12,11 @@ https://aimed-hku.github.io/bhi-2026/
 - **Demo 2:** Reserved; no notebook link yet.
 - **Demo 3:** Multimodal Medical Agent.
 
-The page contains the three demo entries and a copy-link button. It does not display QR codes. Separate Demo 1 and Demo 3 QR images for presentation slides are supplied as `Demo-1-QR.png` / `.svg` and `Demo-3-QR.png` / `.svg`. No code is generated for the unavailable Demo 2. The website uses no analytics, remote fonts, or external JavaScript. Notebook weights remain in the course's existing Drive resources; this repository only hosts the entry page.
+The page contains three demo entries and a copy-link button. Demo 1 and Demo 3 each display a QR code inside their card, linking directly to the corresponding Colab notebook. Demo 2 displays “QR code coming soon” until its notebook is available. The same QR images are available for presentation slides as `Demo-1-QR.png` / `.svg` and `Demo-3-QR.png` / `.svg`. The website uses no analytics, remote fonts, or external JavaScript. Notebook weights remain in the course's existing Drive resources; this repository only hosts the entry page.
 
 ## Update links
 
-Edit `config.js`. To activate Demo 2, fill in its title, description, tags, note, and HTTPS URL, then set `available: true`. The hub URL remains unchanged. Regenerate a demo QR image if its Colab URL changes.
+Edit `config.js`. To activate Demo 2, fill in its title, description, tags, note, and HTTPS URL, generate its QR image and set `qrImage` to the image filename, then set `available: true`. The hub URL remains unchanged. Regenerate a demo QR image if its Colab URL changes.
 
 ## Publish with GitHub Pages
 
