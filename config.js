@@ -12,9 +12,13 @@ window.BHI_CONFIG = {
       available: true
     },
     {
-      number: '02', label: 'Demo 2', title: 'More to explore',
-      description: 'The second demo will appear here when its notebook is available.',
-      tags: [], note: 'Check back here for the next notebook.', url: '', available: false
+      number: '02', label: 'Demo 2', title: 'Diffusion and Flow Matching',
+      description: 'Explore diffusion and flow matching through 2D transport and CT image generation. Compare sampling budgets and investigate CT restoration.',
+      tags: ['Diffusion', 'Flow Matching', 'CT Imaging'],
+      note: 'Pretrained models included · CPU works; GPU speeds up sampling',
+      url: 'https://colab.research.google.com/drive/1L3uZhg_xrCwLKJoB7CzJla4kEATquh8n?usp=sharing',
+      qrImage: 'Demo-2-QR.png',
+      available: true
     },
     {
       number: '03', label: 'Demo 3', title: 'Multimodal Medical Agent',
