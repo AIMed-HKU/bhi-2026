@@ -21,8 +21,8 @@ window.BHI_CONFIG = {
       description: 'Work through a small Qwen-based workflow using a synthetic spine image and fictional patient records.',
       tags: ['Qwen', 'Multimodal AI'],
       note: 'Follow the runtime instructions in the notebook',
-      url: 'https://colab.research.google.com/drive/1vli_8MQVt_g5nDZvsCzi8192OHsojluc?usp=sharing',
-      qrImage: 'Demo-3-QR.png',
+      url: 'https://colab.research.google.com/drive/1Bgeud9MAgkfdnq5hE-qsUcarTG-D4L2K?usp=sharing',
+      qrImage: 'Demo-3-QR.png?v=20261214-demo3',
       available: true
     }
   ]
